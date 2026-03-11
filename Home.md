@@ -22,7 +22,7 @@
 └─────────────────────┘         └──────────────────────────┘
 
 ┌─────────────────────────────────────────────────────────┐
-│              Auto-Notifier (Retool Workflow)             │
+│              Auto-Notifier (Retool Workflow)            │
 │                                                         │
 │  Runs daily → pulls next-day events from Facilitron →   │
 │  applies room→reader mappings → emails renters with     │
@@ -43,10 +43,10 @@ Runbook | Common operational tasks and troubleshooting procedures
 </body>
 </html># DAX — Automated Door Access by Reservation
 
-**Vendor:** [[Detrios](https://claude.ai/chat/344208dd-bcc6-4a59-b873-6d5d77fe46dd#)](#) <!-- TODO: Detrios vendor site -->  
+**Vendor:** [Detrios](https://www.detrios.com/dax/)
 **Product:** DAX  
 **District Deployment:** Hillsboro School District  
-**Primary Contact:** Emmanuel (HSD IT/Facilities)
+**Primary Contact:** Emmanuel Moncada (HSD)
 
 ---
 
@@ -72,7 +72,7 @@ HSD's responsibilities are limited to **configuration and integration management
 └─────────────────────┘         └──────────────────────────┘
 
 ┌─────────────────────────────────────────────────────────┐
-│              Auto-Notifier (Retool Workflow)             │
+│              Auto-Notifier (Retool Workflow)            │
 │                                                         │
 │  Runs daily → pulls next-day events from Facilitron →   │
 │  applies room→reader mappings → emails renters with     │
@@ -98,9 +98,9 @@ HSD's responsibilities are limited to **configuration and integration management
 | Resource | Link |
 |---|---|
 | DAX Admin Console | http://hilldax/dax |
-| Retool Workflow — Auto-Notifier | [<!-- TODO: Retool workflow direct link -->](https://hsd1j.retool.com/workflows/a94ae32f-360d-4a1a-81be-2d10820fd0db) |
-| Room-to-Reader Mapping | [<!-- TODO: Google Sheet / Drive doc -->](https://docs.google.com/spreadsheets/d/1DmSXX_WRDscMqNDIQsQpfpLkkl-KvQxGAveR0OU_cZk/edit?usp=sharing) |
-| Facilitron API Docs | [[facilitron-dev-1c08d20.zuplo.site](https://facilitron-dev-1c08d20.zuplo.site/api-overview)](https://facilitron-dev-1c08d20.zuplo.site/api-overview) |
+| Retool Workflow — Auto-Notifier | https://hsd1j.retool.com/workflows/a94ae32f-360d-4a1a-81be-2d10820fd0db |
+| Room-to-Reader Mapping | https://docs.google.com/spreadsheets/d/1DmSXX_WRDscMqNDIQsQpfpLkkl-KvQxGAveR0OU_cZk/edit?usp=sharing |
+| Facilitron API Docs | https://facilitron-dev-1c08d20.zuplo.site/api-overview |
 
 
 ---
