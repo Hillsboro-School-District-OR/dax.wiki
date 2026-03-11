@@ -1,35 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>DAX — Automated Door Access by Reservation</h1>
-<p><strong>Vendor:</strong> <a href="https://claude.ai/chat/344208dd-bcc6-4a59-b873-6d5d77fe46dd#">Detrios</a> &lt;!-- TODO: Detrios vendor site --&gt;<br>
-<strong>Product:</strong> DAX<br>
-<strong>District Deployment:</strong> Hillsboro School District<br>
-<strong>Primary Contact:</strong> Emmanuel (HSD IT/Facilities)</p>
-<hr>
-<h2>What is DAX?</h2>
-<p>DAX is a licensed platform from Detrios that automates physical door access based on facility reservation schedules. It connects HSD's reservation system (Facilitron) to the district's access control system (Lenel OnGuard), unlocking and relocking doors automatically based on approved reservation times — with no manual intervention required.</p>
-<p>HSD's responsibilities are limited to <strong>configuration and integration management</strong>. DAX itself is a licensed product; its application code is not modified by district staff.</p>
-<hr>
-<h2>System at a Glance</h2>
-<pre><code>┌─────────────────────┐         ┌──────────────────────────┐
-│     Facilitron      │◄───────►│   DAX (on HILLDAX)       │
-│  (Reservations)     │  API    │                          │
-└─────────────────────┘         │  - Imports reservations  │
-                                │  - Applies room→reader   │
-┌─────────────────────┐         │    mappings              │
-│  Lenel OnGuard      │◄───────►│  - Sends unlock/relock   │
-│  (Access Control)   │  OA API │    commands on schedule  │
-└─────────────────────┘         └──────────────────────────┘
 
-┌─────────────────────────────────────────────────────────┐
-│              Auto-Notifier (Retool Workflow)            │
-│                                                         │
-│  Runs daily → pulls next-day events from Facilitron →   │
-│  applies room→reader mappings → emails renters with     │
-│  door access details and timeframes                     │
-└─────────────────────────────────────────────────────────┘
-</code></pre>
-<hr>
 <h2>Wiki Pages</h2>
 
 Page | Description
